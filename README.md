@@ -1,8 +1,13 @@
 # 🧭 Pré-viabilidade de Projetos de Carbono: REDD+, ARR e IFM Lado a Lado
 
+🇧🇷 Português · [🇺🇸 English](README.en.md)
+
 Antes de gastar com inventário, linha de base e validação, quem desenvolve projetos de carbono precisa responder rápido, imóvel por imóvel: **dá projeto aqui? De que tipo? Fecha a conta?** Este projeto faz essa triagem para uma carteira de imóveis rurais. Ele checa o que pode travar o projeto, mede no mapa a área elegível de cada modalidade, estima os créditos ano a ano por 30 anos, monta o fluxo de caixa com três cenários de preço e entrega um **parecer go/no-go** num relatório pronto para o cliente ou o comitê de investimento.
 
 ![Mapa de aptidão](outputs/mapa_aptidao.png)
+
+## 🖥️ Relatório de exemplo
+**[Abrir o relatório →](https://ailtoncastro22.github.io/demos/previabilidade.html)**: decisão por imóvel, premissas e uma ficha por fazenda com mapa de aptidão, quadro de áreas, checagens, gráfico de caixa acumulado e a tabela das modalidades com o parecer.
 
 ## 🎯 Desafio
 A mesma fazenda pode servir para modalidades diferentes, e cada uma tem regras e economia próprias:
