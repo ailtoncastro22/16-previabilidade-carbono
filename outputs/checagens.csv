@@ -1,0 +1,16 @@
+checagem,status,detalhe,imovel
+Cadastro Ambiental Rural,ok,CAR ativo,F1
+Documento da terra,ok,Título definitivo,F1
+Floresta pública não destinada,ok,Sem sobreposição,F1
+Reserva Legal,ok,Exigida 50%: cumprida,F1
+Desmatamento recente no imóvel,ressalva,796 ha entre 2014 e 2024: checar autorização de supressão e embargos,F1
+Cadastro Ambiental Rural,ok,CAR ativo,F2
+Documento da terra,ok,Título definitivo,F2
+Floresta pública não destinada,ok,Sem sobreposição,F2
+Reserva Legal,ok,Exigida 80%: cumprida,F2
+Desmatamento recente no imóvel,ok,196 ha entre 2014 e 2024,F2
+Cadastro Ambiental Rural,ressalva,CAR pendente: regularizar antes da validação,F3
+Documento da terra,ressalva,Posse (sem título): comprovar posse e cadeia dominial para ter direito aos créditos,F3
+Floresta pública não destinada,impeditivo,1.008 ha sobrepostos (24% do imóvel): a área não é do declarante até prova em contrário,F3
+Reserva Legal,ressalva,Exigida 50%: déficit de 1.202 ha a recompor por lei (não gera crédito adicional),F3
+Desmatamento recente no imóvel,ressalva,213 ha entre 2014 e 2024: checar autorização de supressão e embargos,F3

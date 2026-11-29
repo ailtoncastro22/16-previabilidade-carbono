@@ -1,0 +1,10 @@
+imovel,modalidade,area_elegivel_ha,creditos_30a,creditos_medios_ano,vpl_baixo,vpl_base,vpl_alto,vpl_base_agrupado,tir_base,payback_base_anos,preco_equilibrio,veredito
+F1,REDD+,5063,936885,31229,589530,1475294,2951569,1679839,0.8543815723536221,2.0,2.0,Viável
+F1,ARR,2037,469575,15652,-1500226,-162633,1509358,41912,0.0936960581536298,15.0,31.46,Inviável nas premissas
+F1,IFM,0,0,0,-406551,-406551,-406551,-202006,,,,Inelegível
+F2,REDD+,23696,377859,12595,-576896,-268685,245000,-64140,,,9.62,Inviável nas premissas
+F2,ARR,822,189522,6317,-768928,-229070,445752,-24525,0.07972433433441573,15.0,35.09,Inviável nas premissas
+F2,IFM,23696,856540,28551,-480938,211164,1133967,415709,0.1821765880153895,8.0,8.08,Viável no cenário base
+F3,REDD+,634,68377,2279,-345641,-285406,-185015,-80861,,,21.21,Inviável nas premissas
+F3,ARR,0,0,0,-274030,-274030,-274030,-69485,,,,Inelegível
+F3,IFM,0,0,0,-406551,-406551,-406551,-202006,,,,Inelegível
