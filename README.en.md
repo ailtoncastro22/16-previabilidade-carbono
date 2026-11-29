@@ -7,7 +7,7 @@ Before spending on inventory, baseline and validation, carbon project developers
 ![Suitability map](outputs/mapa_aptidao.png)
 
 ## 🖥️ Sample report
-**[Open the report →](https://ailtoncastro22.github.io/demos/previabilidade.html)** (in Portuguese): decision per property, assumptions and one record per farm with a suitability map, area table, checks, cumulative cash chart and the modality table with the verdict.
+**[Open the report →](https://ailtoncastro22.github.io/demos/previabilidade.html?lang=en)** (in English, with a PT/EN switch; the embedded map sheet and charts are in Portuguese): decision per property, assumptions and one record per farm with a suitability map, area table, checks, cumulative cash chart and the modality table with the verdict.
 
 ## 🎯 Challenge
 The same farm may suit different modalities, and each one has its own rules and economics:
@@ -98,4 +98,4 @@ python src/previabilidade.py
 ## 🛠️ Technologies
 Python · rasterio · GeoPandas · NumPy · pandas · Matplotlib · financial math (NPV, IRR, break-even price) · cartography (A4 layout) · HTML/CSS
 
-> The report, maps and code are in Portuguese, the language of the original audience; this page summarizes the project in English.
+> The code and the static charts and maps are in Portuguese, the language of the original audience; the interactive demo can be switched to English, and this page summarizes the project in English.
